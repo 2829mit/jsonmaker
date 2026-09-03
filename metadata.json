@@ -1,0 +1,6 @@
+{
+  "name": "Tank Calibration JSON Generator",
+  "description": "Automate creation of tank calibration level JSON configurations from Excel and CSV sensor reading files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
